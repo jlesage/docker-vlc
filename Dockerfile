@@ -5,13 +5,13 @@
 #
 
 # Pull base image.
-FROM jlesage/baseimage-gui:alpine-3.24-v4.15.3
+FROM jlesage/baseimage-gui:alpine-3.25-v4.15.4
 
 # Docker image version is provided via build arg.
 ARG DOCKER_IMAGE_VERSION=
 
 # Define software versions.
-ARG VLC_VERSION=3.0.23-r4
+ARG VLC_VERSION=3.0.23-r13
 
 # Define working directory.
 WORKDIR /tmp
